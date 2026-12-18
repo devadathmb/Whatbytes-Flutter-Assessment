@@ -59,8 +59,8 @@ lib/
 ### Setup
 
 ```bash
-git clone <your-repo-url>
-cd <your-repo-folder>
+git clone https://github.com/devadathmb/Whatbytes-Flutter-Assessment
+cd Whatbytes-Flutter-Assessmen
 flutter pub get
 ```
 
