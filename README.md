@@ -119,8 +119,4 @@ The app watches the live task list and keeps the scheduled notifications in step
 
 - Reminders are **local to the device**. A device only schedules them after the app has run and synced the task. Server-driven push (for reminders when the app is closed everywhere) would need Firebase Cloud Messaging and a Cloud Function.
 - Tasks created before due times were added are stored at midnight and show as 12:00 AM until edited.
-- **Delete completed** asks for confirmation and has no undo.
-
-## Screenshots
-
-_Add screenshots of the task list (light and dark), the task form and the filter bar here._
+- **Delete completed** Delete easily with a simple click and the undo snack bar pops up.
