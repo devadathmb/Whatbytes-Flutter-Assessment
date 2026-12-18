@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "491570189162",
+    "project_id": "whatbytes-assessment",
+    "storage_bucket": "whatbytes-assessment.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:491570189162:android:5ae3e8c36c642ea38acb13",
+        "android_client_info": {
+          "package_name": "com.example.whatabytes_assessment"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "491570189162-bpr5apc0kqnm16gf4qelg26gnbi75omm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAI1vq_-38muLqBR0HpprUL18bhT-LP7wQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "491570189162-bpr5apc0kqnm16gf4qelg26gnbi75omm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
