@@ -6,6 +6,7 @@ import '../../../core/utils/validators.dart';
 import '../../../core/widgets/auth_scaffold.dart';
 import 'auth_providers.dart';
 import 'register_page.dart';
+import '../../../core/widgets/google_sign_in_section.dart';
 
 class LoginPage extends ConsumerStatefulWidget {
   const LoginPage({super.key});
@@ -88,6 +89,11 @@ class _LoginPageState extends ConsumerState<LoginPage> {
                       width: 20,
                       child: CircularProgressIndicator(strokeWidth: 2))
                   : const Text('Sign in'),
+            ),
+            GoogleSignInSection(
+              loading: loading,
+              onPressed: () =>
+                  ref.read(authControllerProvider.notifier).signInWithGoogle(),
             ),
             const SizedBox(height: 8),
             TextButton(

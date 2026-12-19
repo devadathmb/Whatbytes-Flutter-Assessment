@@ -5,6 +5,7 @@ import '../../../core/utils/ui.dart';
 import '../../../core/utils/validators.dart';
 import '../../../core/widgets/auth_scaffold.dart';
 import 'auth_providers.dart';
+import '../../../core/widgets/google_sign_in_section.dart';
 
 class RegisterPage extends ConsumerStatefulWidget {
   const RegisterPage({super.key});
@@ -34,18 +35,17 @@ class _RegisterPageState extends ConsumerState<RegisterPage> {
     await ref
         .read(authControllerProvider.notifier)
         .register(_email.text, _password.text);
-    if (!mounted) return;
-    // Firebase signs the user in automatically; the AuthGate swaps to the
-    // task list underneath, so close this pushed route.
-    if (!ref.read(authControllerProvider).hasError) {
-      Navigator.of(context).popUntil((r) => r.isFirst);
-    }
   }
 
   @override
   Widget build(BuildContext context) {
     ref.listen(authControllerProvider, (_, next) {
       if (next.hasError) showError(context, next.error!);
+    });
+    // Email sign-up and Google sign-in both end with a signed-in user. The
+    // AuthGate swaps to the task list underneath, so close this pushed route.
+    ref.listen(currentUserProvider, (_, user) {
+      if (user != null) Navigator.of(context).popUntil((r) => r.isFirst);
     });
     final loading = ref.watch(authControllerProvider).isLoading;
 
@@ -107,6 +107,11 @@ class _RegisterPageState extends ConsumerState<RegisterPage> {
                       width: 20,
                       child: CircularProgressIndicator(strokeWidth: 2))
                   : const Text('Create account'),
+            ),
+            GoogleSignInSection(
+              loading: loading,
+              onPressed: () =>
+                  ref.read(authControllerProvider.notifier).signInWithGoogle(),
             ),
           ],
         ),
