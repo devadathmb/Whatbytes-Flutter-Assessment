@@ -14,6 +14,14 @@
       },
       "oauth_client": [
         {
+          "client_id": "491570189162-eljsnuof137jou3qatoe30qjbbge986o.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.whatabytes_assessment",
+            "certificate_hash": "caf9da49803d09d3868b18cc40a9a358c1f608dd"
+          }
+        },
+        {
           "client_id": "491570189162-bpr5apc0kqnm16gf4qelg26gnbi75omm.apps.googleusercontent.com",
           "client_type": 3
         }
@@ -29,6 +37,13 @@
             {
               "client_id": "491570189162-bpr5apc0kqnm16gf4qelg26gnbi75omm.apps.googleusercontent.com",
               "client_type": 3
+            },
+            {
+              "client_id": "491570189162-rmedsin2lqnppgotk03b6q9kb4i71sl4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.whatabytesAssessment"
+              }
             }
           ]
         }
